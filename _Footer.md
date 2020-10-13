@@ -1,1 +1,1 @@
-![](/Users/macbookpro/Desktop/Simulator Screen Shot - iPhone 11 - 2020-10-13 at 10.45.36.png)
+![image](/Users/macbookpro/Desktop/Simulator Screen Shot - iPhone 11 - 2020-10-13 at 10.45.36.png)
